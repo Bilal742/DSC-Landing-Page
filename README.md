@@ -29,16 +29,6 @@ A modern, responsive **DSC (Developer Student Club) Landing Page** built with **
 
 ---
 
-## 🎯 Screenshots
-
-### Desktop View
-![Desktop View](https://your-image-link.com/desktop.jpg)
-
-### Mobile View
-![Mobile View](https://your-image-link.com/mobile.jpg)
-
----
-
 ## 🚀 Getting Started
 
 1. **Clone the repository**
