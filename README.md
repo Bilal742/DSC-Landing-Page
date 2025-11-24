@@ -1,7 +1,5 @@
 # DSC Landing Page
 
-![DSC Banner](https://your-image-link.com/banner.jpg)
-
 A modern, responsive **DSC (Developer Student Club) Landing Page** built with **HTML** and **CSS**. This website is designed to provide an engaging platform for students to explore DSC events, services, and join the community.
 
 ---
